@@ -1,6 +1,9 @@
+
+
 To use [Neovim] with vim-anywhere, replace MacVim with a GUI for
 Neovim.
 
+**This no longer works**
 ## Steps To Replace MacVim with Neovim.app
 
 As of this writing, [Neovim.app] is working as a replacement on macOS
